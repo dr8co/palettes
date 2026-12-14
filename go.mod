@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	charm.land/lipgloss/v2 v2.1.1
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 )
 
 require (
